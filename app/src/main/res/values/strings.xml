@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PaisaPulse</string>
+    <string name="tagline">Every Payment. Every Rupee. In Control.</string>
+    <string name="listener_label">PaisaPulse payment detection</string>
+    <string name="channel_updates_name">Spending updates</string>
+    <string name="channel_updates_desc">A short update after each confirmed payment</string>
+    <string name="channel_alerts_name">Budget alerts</string>
+    <string name="channel_alerts_desc">Alerts when you approach or exceed your daily budget</string>
+    <string name="widget_description">Daily budget ring, spending and recent payments. Resize for more detail.</string>
+</resources>
